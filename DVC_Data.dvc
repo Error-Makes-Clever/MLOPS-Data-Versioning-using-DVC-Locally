@@ -1,0 +1,6 @@
+outs:
+- md5: e3626566087d76c2336ec9503e6b5098.dir
+  size: 74
+  nfiles: 1
+  hash: md5
+  path: DVC_Data
